@@ -17,7 +17,6 @@ const PROFILE = {
   avatar:   "/avatar.jpg",   // public/ に置く画像パス。なければ initials にフォールバック
   initials: "JF",            // 画像が読み込めないときのフォールバック文字
   table: [
-    { label: "Birthday",  value: "2003年11月28日" },
     { label: "Location",  value: "東京都" },
     { label: "Education", value: "東京科学大学 環境・社会理工学院 社会・人間科学系" },
     { label: "Languages", value: "日本語（母国語）/ 英語" },
